@@ -2,13 +2,12 @@
 
 [![CI](https://github.com/bruce12-glitch/Smart-Traffic-Route-/actions/workflows/ci.yml/badge.svg)](https://github.com/bruce12-glitch/Smart-Traffic-Route-/actions/workflows/ci.yml)
 [![Deploy to GitHub Pages](https://github.com/bruce12-glitch/Smart-Traffic-Route-/actions/workflows/pages-deploy.yml/badge.svg)](https://github.com/bruce12-glitch/Smart-Traffic-Route-/actions/workflows/pages-deploy.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An interactive demo that visualizes AI search algorithms — **A\*** and **Uniform Cost Search (UCS)** — finding optimal routes across a traffic-style weighted grid.
 
 **[View the live demo →](https://trafficrouteoptimizer.vercel.app)**
 
-![Demo](assets/demo.svg)
+![Demo](Traffic-Route-Optimizer-main/assets/demo.svg)
 
 ## What it does
 
@@ -34,7 +33,9 @@ Then open `Traffic-Route-Optimizer-main/public/index.html` directly, or visit th
 
 ```
 ├── Traffic-Route-Optimizer-main/
-│   ├── public/          # Static demo (index.html, grid viewer, demo.svg)
+│   ├── assets/
+│   │   └── demo.svg
+│   ├── public/          # Static demo (index.html)
 │   ├── src/
 │   │   └── algorithms/
 │   │       └── search.js  # A* and UCS implementations
@@ -73,4 +74,4 @@ The `public/` directory is published two ways:
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+All rights reserved — see [LICENSE](LICENSE) for details.
